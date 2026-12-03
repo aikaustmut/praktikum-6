@@ -1,0 +1,11 @@
+[2026-11-26 14:18:17.575] [MONITOR] CONNECTED rc=Success -> subscribe 'unib/kelompok_01_9421ww/node_lwt_01/status'
+[2026-11-26 14:18:22.637] [SENSOR] CONNECTED keepalive=10s | Published ONLINE (retained)
+[2026-11-26 14:18:22.812] [MONITOR-RX] [RETAIN=0] [QoS=1] unib/kelompok_01_9421ww/node_lwt_01/status -> {"node_id": "node_lwt_01", "group_id": "kelompok_01_9421ww", "status": "online", "reason": "connected"}
+[2026-11-26 14:18:22.812] [SENSOR] TELEMETRY #1 -> {"node_id": "node_lwt_01", "seq": 1, "elapsed_s": 0.0}
+[2026-11-26 14:18:25.813] [SENSOR] TELEMETRY #2 -> {"node_id": "node_lwt_01", "seq": 2, "elapsed_s": 3.0}
+[2026-11-26 14:18:28.813] [SENSOR] TELEMETRY #3 -> {"node_id": "node_lwt_01", "seq": 3, "elapsed_s": 6.0}
+[2026-11-26 14:18:31.814] [SENSOR] TELEMETRY #4 -> {"node_id": "node_lwt_01", "seq": 4, "elapsed_s": 9.0}
+[2026-11-26 14:18:34.815] [SENSOR] TELEMETRY #5 -> {"node_id": "node_lwt_01", "seq": 5, "elapsed_s": 12.0}
+[2026-11-26 14:18:37.812] [SENSOR] >>> SIMULASI CRASH (hang mode: loop_stop tanpa DISCONNECT) <<<
+[2026-11-26 14:18:52.088] [MONITOR-RX] [RETAIN=0] [QoS=1] unib/kelompok_01_9421ww/node_lwt_01/status -> {"node_id": "node_lwt_01", "group_id": "kelompok_01_9421ww", "status": "offline", "reason": "lwt"}
+[2026-11-26 14:18:52.089] [HASIL LWT] got_lwt=True | t_crash=2026-11-26 14:18:37.812 | t_LWT=2026-11-26 14:18:52.088 | delta_t=14.276s
